@@ -1,0 +1,5 @@
+interface:
+  display_name: "Phone A key frames"
+  short_description: "Pull and sort phone A's key frames for trials 1-30"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,10 @@
+*.jpg
+*.jpeg
+*.heic
+*.png
+raw/
+by_trial/
+REPORT.md
+INDEX.csv
+.DS_Store
+__pycache__/
